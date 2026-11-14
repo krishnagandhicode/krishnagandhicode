@@ -1,4 +1,6 @@
- Web Developer | GSoC ’26 Contributor @joomla! | AI & RAG Automation | Joomla! PD Bug Squad Member 
+[![An image of @krishnagandhicode's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/krishnagandhicode)](https://holopin.io/@krishnagandhicode)
+
+Web Developer | GSoC ’26 Contributor @joomla! | AI & RAG Automation | Joomla! PD Bug Squad Member 
 
 Tech/Skills:
 Java | PHP | JavaScript | Python | APIs | Machine Learning | AI
